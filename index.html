@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Canopy</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <h1 class="title">🌿 Urban Canopy</h1>
+    <p class="subtitle">Connecting Land Givers & Green Makers</p>
+  </header>
+
+  <main>
+    <!-- Land Registration Form -->
+    <section class="form-section">
+      <h2>Land Registration Form</h2>
+      <form id="landForm">
+        <label>Full Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" id="phone" required>
+
+        <label>Land Location (City/Area):</label>
+        <input type="text" id="location" required>
+
+        <label>Land Size (in acres/sq. yards):</label>
+        <input type="text" id="size" required>
+
+        <label>Preferred NGO Collaboration:</label>
+        <select id="ngo" required>
+          <option value="">--Select--</option>
+          <option value="Biotasoil">Biotasoil Foundation</option>
+          <option value="Million Miyawaki">Million Miyawaki Foundation</option>
+          <option value="Other">Other NGO</option>
+        </select>
+
+        <label>Purpose of Giving Land:</label>
+        <textarea id="purpose" rows="3" placeholder="Eg: For afforestation, Miyawaki plantation..."></textarea>
+
+        <button type="submit">Submit Land Details</button>
+      </form>
+    </section>
+
+    <!-- NGO Links -->
+    <section class="ngo-links">
+      <h2>Partner NGOs</h2>
+      <div class="ngo-buttons">
+        <a href="https://biotasoil.org/" target="_blank">🌱 Biotasoil Foundation</a>
+        <a href="https://www.millionmiyawakifoundation.org/" target="_blank">🌳 Million Miyawaki Foundation</a>
+      </div>
+    </section>
+
+    <!-- Display Registered Lands -->
+    <section class="list-section">
+      <h2>Available Land for Collaboration</h2>
+      <ul id="landList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>🌍 Urban Canopy | Building Greener Cities Together</p>
+  </footer>
+</body>
+</html>
